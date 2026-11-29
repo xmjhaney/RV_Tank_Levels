@@ -18,6 +18,10 @@ Here is a link for ESP Home - you can download the IDE and learn how to use it h
 
 https://esphome.io
 
+Here is a link to the Mopeka Tank sensors (note the Water tank uses a Universal Pro Check that includes a mounting flange):
+
+https://mopeka.com/consumer-solutions/
+
 Here is a photo of the finished Tank Level project:
 
 <img width="1280" height="960" alt="IMG_1350" src="https://github.com/user-attachments/assets/0d2d5c66-a016-4932-befd-4bcf4a35b9a9" />
