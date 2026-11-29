@@ -17,3 +17,7 @@ See code for Calibration and areas to insert your BLE MAC addresses for your sen
 Here is a link for ESP Home - you can download the IDE and learn how to use it here
 
 https://esphome.io
+
+Here is a photo of the finished Tank Level project:
+
+<img width="1280" height="960" alt="IMG_1350" src="https://github.com/user-attachments/assets/0d2d5c66-a016-4932-befd-4bcf4a35b9a9" />
